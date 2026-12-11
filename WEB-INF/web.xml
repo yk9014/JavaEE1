@@ -228,6 +228,15 @@
 		<servlet-name>front</servlet-name>
 		<url-pattern>/front</url-pattern>
 	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>inputsqlservlet</servlet-name>
+		<servlet-class>jdbcservlet.InputSqlServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>inputsqlservlet</servlet-name>
+		<url-pattern>/inputsqlservlet</url-pattern>
+	</servlet-mapping>
 	
 	<!--ここからセッションがらみ-->
 	<servlet>
