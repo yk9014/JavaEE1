@@ -10,6 +10,7 @@ import jakarta.servlet.http.HttpServletResponse;
 
 import tera.UserBean;
 
+///AddUserServlet
 public class AddUserServlet extends HttpServlet {
 	
 	//ArrayListを使用
