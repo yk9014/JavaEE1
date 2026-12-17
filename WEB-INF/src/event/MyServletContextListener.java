@@ -9,6 +9,7 @@ public class MyServletContextListener implements ServletContextListener {
 		//オーバーライドする 
 		//WEBアプリケーションの開始直後に 
 		//サーブレットコンテナから呼び出される
+		//コメントが詠めない
 		System.out.println("20260525init dgj:akgal;:wg;:wejgl;:smlkadjglwk;ejfgal;jglkngal;kjgval;dwlkadlkwfgalkwdl;kal;ksadl;ksgaljwda;ljwekjg:adhgalwnvaoipevnrpbgvaowmgqoavaobnv;oea");
 	}
 
