@@ -9,6 +9,5 @@
         "/Users/yk/tomcat10/lib/servlet-api.jar",
         "WEB-INF/lib/**/*.jar" 
     ],
-    "java.format.settings.url": ".vscode/java-formatter.xml",
-    "java.configuration.runtimes": []
+    "java.format.settings.url": ".vscode/java-formatter.xml"
 }
